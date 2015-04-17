@@ -16,3 +16,4 @@
 - [ ] Add C++ example with ember-cli-emscripten
 - [ ] Work on live coding demo
 - [ ] Set up bonfirejs.com website
+- [ ] Add compatibility with other databases
