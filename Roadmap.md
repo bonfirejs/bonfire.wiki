@@ -1,0 +1,18 @@
+- [X] Create TODO wiki page
+- [ ] Create bf-demo app
+- [ ] Add tests
+- [ ] Add documentation
+- [ ] Create new components
+  - [ ] Create bf-chat
+  - [ ] Create bf-table
+  - [ ] Create bf-sunburst-chart
+  - [ ] Create bf-pie-chart
+  - [ ] Create bf-donut-chart
+  - [ ] Create bf-gauge-chart
+  - [ ] Create bf-bar-chart
+  - [ ] Create bf-line-chart
+- [ ] Create top-level project that sets up EmberPouch w/ backend
+- [ ] Migrate to pods
+- [ ] Add C++ example with ember-cli-emscripten
+- [ ] Work on live coding demo
+- [ ] Set up bonfirejs.com website
