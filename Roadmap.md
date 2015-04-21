@@ -1,6 +1,8 @@
 - [X] Create TODO wiki page
 - [X] Create bf-demo app
 - [ ] Create top-level project that sets up EmberPouch w/ backend
+- [ ] Work on live coding demo
+- [ ] Set up bonfirejs.com website
 - [ ] Add tests
 - [ ] Add documentation
 - [ ] Create new components
@@ -14,6 +16,4 @@
   - [ ] Create bf-line-chart
 - [ ] Migrate to pods
 - [ ] Add C++ example with ember-cli-emscripten
-- [ ] Work on live coding demo
-- [ ] Set up bonfirejs.com website
 - [ ] Add compatibility with other databases
