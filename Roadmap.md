@@ -1,5 +1,6 @@
 - [X] Create TODO wiki page
-- [ ] Create bf-demo app
+- [X] Create bf-demo app
+- [ ] Create top-level project that sets up EmberPouch w/ backend
 - [ ] Add tests
 - [ ] Add documentation
 - [ ] Create new components
@@ -11,7 +12,6 @@
   - [ ] Create bf-gauge-chart
   - [ ] Create bf-bar-chart
   - [ ] Create bf-line-chart
-- [ ] Create top-level project that sets up EmberPouch w/ backend
 - [ ] Migrate to pods
 - [ ] Add C++ example with ember-cli-emscripten
 - [ ] Work on live coding demo
