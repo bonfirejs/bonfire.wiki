@@ -5,13 +5,19 @@
 - [ ] Set up bonfirejs.com website
 - [ ] Add tests
 - [ ] Add documentation
-- [ ] Create new components
+- [ ] Create scaffolding components
+  - [X] Create bf-app
+  - [X] Create bf-grid
+  - [X] Create bf-header
+  - [X] Create bf-nav
+  - [X] Create bf-box
   - [ ] Create bf-chat
+- [ ] Create chart components
+  - [X] Create bf-gauge
   - [ ] Create bf-table
   - [ ] Create bf-sunburst-chart
   - [ ] Create bf-pie-chart
   - [ ] Create bf-donut-chart
-  - [ ] Create bf-gauge-chart
   - [ ] Create bf-bar-chart
   - [ ] Create bf-line-chart
 - [ ] Migrate to pods
