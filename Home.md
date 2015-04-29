@@ -1,1 +1,1 @@
-[Roadmap](Roadmap)
+[Roadmap](Roadmap)![Bonfire.js Architecture](https://docs.google.com/drawings/d/1gZS7vuRwhJBKCerq8ES0wS7mD0kqOy3af7vqPP_BO1A/pub?w=1129&h=725)
